@@ -1,0 +1,6 @@
+pymupdf #Extracts clean text from PDFs
+tqdm  #Progress bar for loops
+sentence-transformers # Pre-trained models for sentence embeddings
+faiss-cpu # Efficient similarity search and clustering of dense vectors
+numpy #Numerical operations
+
